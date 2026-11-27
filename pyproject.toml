@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rezdiffra-market-intelligence"
+version = "0.1.0"
+description = "Local public-data pipeline that monitors Rezdiffra (resmetirom) utilization, safety, pricing, and trials."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32",
+    "pandas>=2.2",
+    "SQLAlchemy>=2.0",
+    "psycopg2-binary>=2.9",
+    "pydantic>=2.6",
+    "python-dotenv>=1.0",
+    "tenacity>=8.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+tableau = ["tableauhyperapi>=0.0.26479"]
+
+[project.scripts]
+rezdiffra = "rezdiffra.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

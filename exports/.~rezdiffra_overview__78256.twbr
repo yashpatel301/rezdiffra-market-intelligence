@@ -1,0 +1,2818 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook source-build='2026.3.2 (20263.26.1120.1648)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <ExplainData_AuthorControls />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <style>
+    <style-rule element='animation'>
+      <format attr='animation-on' value='ao-off' />
+    </style-rule>
+  </style>
+  <datasources>
+    <datasource caption='Cards' inline='true' name='federated.e84e2cc41f502c29e180b759b87' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='cards' name='hyper.e0799bba88861e3c7526c888eba'>
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Rezdiffra/cards.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='hyper.e0799bba88861e3c7526c888eba' name='Extract' table='[Extract].[Extract]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>medicare_beneficiaries_value</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[medicare_beneficiaries_value]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>medicare_beneficiaries_value</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>medicare_beneficiaries_sub</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[medicare_beneficiaries_sub]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>medicare_beneficiaries_sub</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>medicare_spending_value</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[medicare_spending_value]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>medicare_spending_value</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>medicare_spending_sub</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[medicare_spending_sub]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>medicare_spending_sub</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>medicaid_rx_value</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[medicaid_rx_value]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>medicaid_rx_value</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>medicaid_rx_sub</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[medicaid_rx_sub]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>medicaid_rx_sub</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>medicaid_yoy_value</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[medicaid_yoy_value]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>medicaid_yoy_value</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>medicaid_yoy_sub</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[medicaid_yoy_sub]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>medicaid_yoy_sub</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>medicaid_qoq_value</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[medicaid_qoq_value]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>medicaid_qoq_value</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>medicaid_qoq_sub</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[medicaid_qoq_sub]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>medicaid_qoq_sub</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>prescribers_value</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[prescribers_value]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>prescribers_value</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>prescribers_sub</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[prescribers_sub]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>prescribers_sub</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>recruiting_value</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[recruiting_value]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>recruiting_value</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>recruiting_sub</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[recruiting_sub]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>recruiting_sub</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>last_refresh</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[last_refresh]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>last_refresh</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Cards' datatype='table' name='[__tableau_internal_object_id__].[cards_9FA13366AA21A9A7A3DEB19FDA9ED923]' role='measure' type='quantitative' />
+      <column caption='Last Refresh' datatype='string' name='[last_refresh]' role='dimension' type='nominal' />
+      <column caption='Medicaid Qoq Sub' datatype='string' name='[medicaid_qoq_sub]' role='dimension' type='nominal' />
+      <column caption='Medicaid Qoq Value' datatype='string' name='[medicaid_qoq_value]' role='dimension' type='nominal' />
+      <column caption='Medicaid Rx Sub' datatype='string' name='[medicaid_rx_sub]' role='dimension' type='nominal' />
+      <column caption='Medicaid Rx Value' datatype='string' name='[medicaid_rx_value]' role='dimension' type='nominal' />
+      <column caption='Medicaid Yoy Sub' datatype='string' name='[medicaid_yoy_sub]' role='dimension' type='nominal' />
+      <column caption='Medicaid Yoy Value' datatype='string' name='[medicaid_yoy_value]' role='dimension' type='nominal' />
+      <column caption='Medicare Beneficiaries Sub' datatype='string' name='[medicare_beneficiaries_sub]' role='dimension' type='nominal' />
+      <column caption='Medicare Beneficiaries Value' datatype='string' name='[medicare_beneficiaries_value]' role='dimension' type='nominal' />
+      <column caption='Medicare Spending Sub' datatype='string' name='[medicare_spending_sub]' role='dimension' type='nominal' />
+      <column caption='Medicare Spending Value' datatype='string' name='[medicare_spending_value]' role='dimension' type='nominal' />
+      <column caption='Prescribers Sub' datatype='string' name='[prescribers_sub]' role='dimension' type='nominal' />
+      <column caption='Prescribers Value' datatype='string' name='[prescribers_value]' role='dimension' type='nominal' />
+      <column caption='Recruiting Sub' datatype='string' name='[recruiting_sub]' role='dimension' type='nominal' />
+      <column caption='Recruiting Value' datatype='string' name='[recruiting_value]' role='dimension' type='nominal' />
+      <group caption='Action (Last Refresh)' hidden='true' name='[Action (Last Refresh)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[last_refresh]' />
+        </groupfilter>
+      </group>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Cards' id='cards_9FA13366AA21A9A7A3DEB19FDA9ED923'>
+            <properties context=''>
+              <relation connection='hyper.e0799bba88861e3c7526c888eba' name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Medicaid by quarter' inline='true' name='federated.74494493bb4169aed7227b31f92' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='medicaid_quarterly' name='hyper.36948be79cee6841d0c0e45fa7c'>
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Rezdiffra/medicaid_quarterly.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='hyper.36948be79cee6841d0c0e45fa7c' name='Extract' table='[Extract].[Extract]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>period_label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[period_label]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>period_label</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>9</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[medicaid_quarterly_E37D73E88BD19C29C4FC5F40F44850C1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>prescriptions</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[prescriptions]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>prescriptions</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>9</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[medicaid_quarterly_E37D73E88BD19C29C4FC5F40F44850C1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>reimbursement</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[reimbursement]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>reimbursement</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>9</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[medicaid_quarterly_E37D73E88BD19C29C4FC5F40F44850C1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>states_reporting</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[states_reporting]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>states_reporting</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>9</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[medicaid_quarterly_E37D73E88BD19C29C4FC5F40F44850C1]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Medicaid by quarter' datatype='table' name='[__tableau_internal_object_id__].[medicaid_quarterly_E37D73E88BD19C29C4FC5F40F44850C1]' role='measure' type='quantitative' />
+      <column caption='Period Label' datatype='string' name='[period_label]' role='dimension' type='nominal' />
+      <column caption='Prescriptions' datatype='integer' name='[prescriptions]' role='measure' type='quantitative' />
+      <column caption='Reimbursement' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[reimbursement]' role='measure' type='quantitative' />
+      <column caption='States Reporting' datatype='integer' name='[states_reporting]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Medicaid by quarter' id='medicaid_quarterly_E37D73E88BD19C29C4FC5F40F44850C1'>
+            <properties context=''>
+              <relation connection='hyper.36948be79cee6841d0c0e45fa7c' name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Medicare Part D periods' inline='true' name='federated.15fedf90b61557a447d69cff58a' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='medicare_periods' name='hyper.a7f593a8d61221434091556d39c'>
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Rezdiffra/medicare_periods.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='hyper.a7f593a8d61221434091556d39c' name='Extract' table='[Extract].[Extract]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>period</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[period]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>period</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>3</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[medicare_periods_AFD6C16DE1735B064DE03DEC6AB99EC0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>period_order</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[period_order]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>period_order</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>3</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[medicare_periods_AFD6C16DE1735B064DE03DEC6AB99EC0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>measure</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[measure]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>measure</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>4</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[medicare_periods_AFD6C16DE1735B064DE03DEC6AB99EC0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>measure_order</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[measure_order]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>measure_order</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>4</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[medicare_periods_AFD6C16DE1735B064DE03DEC6AB99EC0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>value</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[value]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>value</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>12</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[medicare_periods_AFD6C16DE1735B064DE03DEC6AB99EC0]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Medicare Part D periods' datatype='table' name='[__tableau_internal_object_id__].[medicare_periods_AFD6C16DE1735B064DE03DEC6AB99EC0]' role='measure' type='quantitative' />
+      <column caption='Measure' datatype='string' name='[measure]' role='dimension' type='nominal' />
+      <column caption='Measure Order' datatype='integer' name='[measure_order]' role='measure' type='quantitative' />
+      <column caption='Period' datatype='string' name='[period]' role='dimension' type='nominal' />
+      <column caption='Period Order' datatype='integer' name='[period_order]' role='measure' type='quantitative' />
+      <column caption='Value' datatype='string' name='[value]' role='dimension' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Medicare Part D periods' id='medicare_periods_AFD6C16DE1735B064DE03DEC6AB99EC0'>
+            <properties context=''>
+              <relation connection='hyper.a7f593a8d61221434091556d39c' name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Medicare claims by state' inline='true' name='federated.ee65b728cbfe8110ce83a04c065' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='state_claims' name='hyper.00504a9ab52f429555fc1792015'>
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Rezdiffra/state_claims.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='hyper.00504a9ab52f429555fc1792015' name='Extract' table='[Extract].[Extract]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[state]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>state</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>47</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[state_claims_E51CDDC3FE06CE69E1B390355F70BD44]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>claims</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[claims]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>claims</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>46</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[state_claims_E51CDDC3FE06CE69E1B390355F70BD44]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>prescribers</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[prescribers]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>prescribers</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>35</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[state_claims_E51CDDC3FE06CE69E1B390355F70BD44]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>beneficiaries</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[beneficiaries]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>beneficiaries</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>36</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[state_claims_E51CDDC3FE06CE69E1B390355F70BD44]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spending</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[spending]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>spending</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>47</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[state_claims_E51CDDC3FE06CE69E1B390355F70BD44]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>latitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[latitude]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>latitude</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>41</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[state_claims_E51CDDC3FE06CE69E1B390355F70BD44]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>longitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[longitude]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>longitude</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>45</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[state_claims_E51CDDC3FE06CE69E1B390355F70BD44]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Medicare claims by state' datatype='table' name='[__tableau_internal_object_id__].[state_claims_E51CDDC3FE06CE69E1B390355F70BD44]' role='measure' type='quantitative' />
+      <column caption='Beneficiaries' datatype='integer' name='[beneficiaries]' role='measure' type='quantitative' />
+      <column caption='Claims' datatype='integer' name='[claims]' role='measure' type='quantitative' />
+      <column caption='Latitude' datatype='real' name='[latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+      <column caption='Longitude' datatype='real' name='[longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+      <column caption='Prescribers' datatype='integer' name='[prescribers]' role='measure' type='quantitative' />
+      <column caption='Spending' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[spending]' role='measure' type='quantitative' />
+      <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Medicare claims by state' id='state_claims_E51CDDC3FE06CE69E1B390355F70BD44'>
+            <properties context=''>
+              <relation connection='hyper.00504a9ab52f429555fc1792015' name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Top states' inline='true' name='federated.5a87a2bd527aef127696149199d' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='top_states' name='hyper.ca30039880e8074d53cc62c53d0'>
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Rezdiffra/top_states.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='hyper.ca30039880e8074d53cc62c53d0' name='Extract' table='[Extract].[Extract]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[state]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>state</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>10</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[top_states_644AAE9EC681715E2A215C0C2DEB6527]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>claims</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[claims]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>claims</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>10</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[top_states_644AAE9EC681715E2A215C0C2DEB6527]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>prescribers</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[prescribers]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>prescribers</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>10</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[top_states_644AAE9EC681715E2A215C0C2DEB6527]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>beneficiaries</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[beneficiaries]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>beneficiaries</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>10</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[top_states_644AAE9EC681715E2A215C0C2DEB6527]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spending</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[spending]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>spending</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>10</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[top_states_644AAE9EC681715E2A215C0C2DEB6527]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Top states' datatype='table' name='[__tableau_internal_object_id__].[top_states_644AAE9EC681715E2A215C0C2DEB6527]' role='measure' type='quantitative' />
+      <column caption='Beneficiaries' datatype='integer' name='[beneficiaries]' role='measure' type='quantitative' />
+      <column caption='Claims' datatype='integer' name='[claims]' role='measure' type='quantitative' />
+      <column caption='Prescribers' datatype='integer' name='[prescribers]' role='measure' type='quantitative' />
+      <column caption='Spending' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[spending]' role='measure' type='quantitative' />
+      <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Top states' id='top_states_644AAE9EC681715E2A215C0C2DEB6527'>
+            <properties context=''>
+              <relation connection='hyper.ca30039880e8074d53cc62c53d0' name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='FAERS by month' inline='true' name='federated.bedbedb9c6b9fc4f0502a2717da' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='faers_monthly' name='hyper.9a7cb0a897520fa7600fb2f91b0'>
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Rezdiffra/faers_monthly.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='hyper.9a7cb0a897520fa7600fb2f91b0' name='Extract' table='[Extract].[Extract]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>month</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[month]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>month</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <approx-count>31</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[faers_monthly_CC4A436A516D56CE8FC6EDA6A0512FDF]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>series</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[series]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>series</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>2</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[faers_monthly_CC4A436A516D56CE8FC6EDA6A0512FDF]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>reports</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[reports]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>reports</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>47</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[faers_monthly_CC4A436A516D56CE8FC6EDA6A0512FDF]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='FAERS by month' datatype='table' name='[__tableau_internal_object_id__].[faers_monthly_CC4A436A516D56CE8FC6EDA6A0512FDF]' role='measure' type='quantitative' />
+      <column caption='Month' datatype='date' name='[month]' role='dimension' type='ordinal' />
+      <column caption='Reports' datatype='integer' name='[reports]' role='measure' type='quantitative' />
+      <column caption='Series' datatype='string' name='[series]' role='dimension' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='FAERS by month' id='faers_monthly_CC4A436A516D56CE8FC6EDA6A0512FDF'>
+            <properties context=''>
+              <relation connection='hyper.9a7cb0a897520fa7600fb2f91b0' name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Top FAERS terms' inline='true' name='federated.4b93d2cfa2582b04b8d7c8ab1d5' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='top_terms' name='hyper.95b18ff534d53a5fdb8cf37fa4e'>
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Rezdiffra/top_terms.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='hyper.95b18ff534d53a5fdb8cf37fa4e' name='Extract' table='[Extract].[Extract]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>preferred_term</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[preferred_term]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>preferred_term</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>10</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[top_terms_4525C2B332DC2651B882505B21766C41]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>report_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[report_count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>report_count</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>10</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[top_terms_4525C2B332DC2651B882505B21766C41]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Top FAERS terms' datatype='table' name='[__tableau_internal_object_id__].[top_terms_4525C2B332DC2651B882505B21766C41]' role='measure' type='quantitative' />
+      <column caption='Preferred Term' datatype='string' name='[preferred_term]' role='dimension' type='nominal' />
+      <column caption='Report Count' datatype='integer' name='[report_count]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Top FAERS terms' id='top_terms_4525C2B332DC2651B882505B21766C41'>
+            <properties context=''>
+              <relation connection='hyper.95b18ff534d53a5fdb8cf37fa4e' name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Clinical trials' inline='true' name='federated.973d26c7d763f7d496b4a5dc8fc' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='trials' name='hyper.ef9a4735c4ca6f3babf4e285c6b'>
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Rezdiffra/trials.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='hyper.ef9a4735c4ca6f3babf4e285c6b' name='Extract' table='[Extract].[Extract]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>nct_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[nct_id]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>nct_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>25</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[trials_172A1C89444C71434951C141894CAB57]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>overall_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[overall_status]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>overall_status</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>4</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[trials_172A1C89444C71434951C141894CAB57]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>phase</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[phase]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>phase</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>5</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[trials_172A1C89444C71434951C141894CAB57]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>studies</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[studies]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>studies</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[trials_172A1C89444C71434951C141894CAB57]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Clinical trials' datatype='table' name='[__tableau_internal_object_id__].[trials_172A1C89444C71434951C141894CAB57]' role='measure' type='quantitative' />
+      <column caption='Nct Id' datatype='string' name='[nct_id]' role='dimension' type='nominal' />
+      <column caption='Overall Status' datatype='string' name='[overall_status]' role='dimension' type='nominal' />
+      <column caption='Phase' datatype='string' name='[phase]' role='dimension' type='nominal' />
+      <column caption='Studies' datatype='integer' name='[studies]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Clinical trials' id='trials_172A1C89444C71434951C141894CAB57'>
+            <properties context=''>
+              <relation connection='hyper.ef9a4735c4ca6f3babf4e285c6b' name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Regulatory events' inline='true' name='federated.232f96af435799294f192c9eee1' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='regulatory' name='hyper.65af192d291cb58d7f315ffa509'>
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Rezdiffra/regulatory.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='hyper.65af192d291cb58d7f315ffa509' name='Extract' table='[Extract].[Extract]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>date</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[date]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>date</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>7</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[regulatory_C37046376ACB8EACCCCF56709564A03A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>source</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[source]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>source</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>2</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[regulatory_C37046376ACB8EACCCCF56709564A03A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>event</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[event]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>event</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>9</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[regulatory_C37046376ACB8EACCCCF56709564A03A]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Regulatory events' datatype='table' name='[__tableau_internal_object_id__].[regulatory_C37046376ACB8EACCCCF56709564A03A]' role='measure' type='quantitative' />
+      <column caption='Date' datatype='string' name='[date]' role='dimension' type='nominal' />
+      <column caption='Event' datatype='string' name='[event]' role='dimension' type='nominal' />
+      <column caption='Source' datatype='string' name='[source]' role='dimension' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Regulatory events' id='regulatory_C37046376ACB8EACCCCF56709564A03A'>
+            <properties context=''>
+              <relation connection='hyper.65af192d291cb58d7f315ffa509' name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Data freshness' inline='true' name='federated.3fa9a12ccebb8e6b1157bf2a495' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='freshness' name='hyper.4e46385e80b506e34c044c277ca'>
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Rezdiffra/freshness.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='hyper.4e46385e80b506e34c044c277ca' name='Extract' table='[Extract].[Extract]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>source</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[source]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>source</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>10</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[freshness_CE8CE117D40B33032D4475ECD8BB6A24]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>freshness</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[freshness]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>freshness</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>3</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[freshness_CE8CE117D40B33032D4475ECD8BB6A24]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>latest_data</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[latest_data]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>latest_data</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>9</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[freshness_CE8CE117D40B33032D4475ECD8BB6A24]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>last_run</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[last_run]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>last_run</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[freshness_CE8CE117D40B33032D4475ECD8BB6A24]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[status]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>status</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[freshness_CE8CE117D40B33032D4475ECD8BB6A24]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Data freshness' datatype='table' name='[__tableau_internal_object_id__].[freshness_CE8CE117D40B33032D4475ECD8BB6A24]' role='measure' type='quantitative' />
+      <column caption='Freshness' datatype='string' name='[freshness]' role='dimension' type='nominal' />
+      <column caption='Last Run' datatype='string' name='[last_run]' role='dimension' type='nominal' />
+      <column caption='Latest Data' datatype='string' name='[latest_data]' role='dimension' type='nominal' />
+      <column caption='Source' datatype='string' name='[source]' role='dimension' type='nominal' />
+      <column caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Data freshness' id='freshness_CE8CE117D40B33032D4475ECD8BB6A24'>
+            <properties context=''>
+              <relation connection='hyper.4e46385e80b506e34c044c277ca' name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Data freshness'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f3a5f' fontsize='11'>Data freshness by source</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data freshness' name='federated.3fa9a12ccebb8e6b1157bf2a495' />
+          </datasources>
+          <datasource-dependencies datasource='federated.3fa9a12ccebb8e6b1157bf2a495'>
+            <column caption='Freshness' datatype='string' name='[freshness]' role='dimension' type='nominal' />
+            <column caption='Last Run' datatype='string' name='[last_run]' role='dimension' type='nominal' />
+            <column caption='Latest Data' datatype='string' name='[latest_data]' role='dimension' type='nominal' />
+            <column-instance column='[freshness]' derivation='None' name='[none:freshness:nk]' pivot='key' type='nominal' />
+            <column-instance column='[last_run]' derivation='None' name='[none:last_run:nk]' pivot='key' type='nominal' />
+            <column-instance column='[latest_data]' derivation='None' name='[none:latest_data:nk]' pivot='key' type='nominal' />
+            <column-instance column='[source]' derivation='None' name='[none:source:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+            <column caption='Source' datatype='string' name='[source]' role='dimension' type='nominal' />
+            <column caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' value='9' />
+            <format attr='width' value='200' />
+            <format attr='text-align' value='left' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.3fa9a12ccebb8e6b1157bf2a495].[none:source:nk]' value='300' />
+            <format attr='width' field='[federated.3fa9a12ccebb8e6b1157bf2a495].[none:freshness:nk]' value='110' />
+            <format attr='width' field='[federated.3fa9a12ccebb8e6b1157bf2a495].[none:latest_data:nk]' value='220' />
+            <format attr='width' field='[federated.3fa9a12ccebb8e6b1157bf2a495].[none:status:nk]' value='80' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.3fa9a12ccebb8e6b1157bf2a495].[none:last_run:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.3fa9a12ccebb8e6b1157bf2a495].[none:source:nk] / ([federated.3fa9a12ccebb8e6b1157bf2a495].[none:freshness:nk] / ([federated.3fa9a12ccebb8e6b1157bf2a495].[none:latest_data:nk] / [federated.3fa9a12ccebb8e6b1157bf2a495].[none:status:nk])))</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{90AD4191-4593-5226-93D0-CCC470E01B48}' />
+    </worksheet>
+    <worksheet name='FAERS by month'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f3a5f' fontsize='11'>FAERS reports naming Rezdiffra as suspect, by receive month</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='FAERS by month' name='federated.bedbedb9c6b9fc4f0502a2717da' />
+          </datasources>
+          <datasource-dependencies datasource='federated.bedbedb9c6b9fc4f0502a2717da'>
+            <column caption='Month' datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column-instance column='[series]' derivation='None' name='[none:series:nk]' pivot='key' type='nominal' />
+            <column caption='Reports' datatype='integer' name='[reports]' role='measure' type='quantitative' />
+            <column caption='Series' datatype='string' name='[series]' role='dimension' type='nominal' />
+            <column-instance column='[reports]' derivation='Sum' name='[sum:reports:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[month]' derivation='Month-Trunc' name='[tmn:month:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.bedbedb9c6b9fc4f0502a2717da].[sum:reports:qk]' scope='rows' value='' />
+            <format attr='title' class='0' field='[federated.bedbedb9c6b9fc4f0502a2717da].[tmn:month:qk]' scope='cols' value='' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.bedbedb9c6b9fc4f0502a2717da].[none:series:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.bedbedb9c6b9fc4f0502a2717da].[sum:reports:qk]</rows>
+        <cols>[federated.bedbedb9c6b9fc4f0502a2717da].[tmn:month:qk]</cols>
+      </table>
+      <simple-id uuid='{D7EE635D-995B-5911-8543-41094E36C21A}' />
+    </worksheet>
+    <worksheet name='KPI Medicaid Rx vs last year'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#8a99ad' fontsize='10'>Medicaid Rx vs last year</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cards' name='federated.e84e2cc41f502c29e180b759b87' />
+          </datasources>
+          <datasource-dependencies datasource='federated.e84e2cc41f502c29e180b759b87'>
+            <column caption='Medicaid Yoy Sub' datatype='string' name='[medicaid_yoy_sub]' role='dimension' type='nominal' />
+            <column caption='Medicaid Yoy Value' datatype='string' name='[medicaid_yoy_value]' role='dimension' type='nominal' />
+            <column-instance column='[medicaid_yoy_sub]' derivation='None' name='[none:medicaid_yoy_sub:nk]' pivot='key' type='nominal' />
+            <column-instance column='[medicaid_yoy_value]' derivation='None' name='[none:medicaid_yoy_value:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_yoy_value:nk]' value='20' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_yoy_value:nk]' value='bold' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_yoy_value:nk]' value='#16877a' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_yoy_sub:nk]' value='9' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_yoy_sub:nk]' value='normal' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_yoy_sub:nk]' value='#8a99ad' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_yoy_value:nk]' />
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_yoy_sub:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#16877a' fontsize='20'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_yoy_value:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#8a99ad' fontsize='9'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_yoy_sub:nk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{0F5D4D3A-1B22-51BA-801C-B32B2C779D29}' />
+    </worksheet>
+    <worksheet name='KPI Medicaid Rx vs prior quarter'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#8a99ad' fontsize='10'>Medicaid Rx vs prior quarter</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cards' name='federated.e84e2cc41f502c29e180b759b87' />
+          </datasources>
+          <datasource-dependencies datasource='federated.e84e2cc41f502c29e180b759b87'>
+            <column caption='Medicaid Qoq Sub' datatype='string' name='[medicaid_qoq_sub]' role='dimension' type='nominal' />
+            <column caption='Medicaid Qoq Value' datatype='string' name='[medicaid_qoq_value]' role='dimension' type='nominal' />
+            <column-instance column='[medicaid_qoq_sub]' derivation='None' name='[none:medicaid_qoq_sub:nk]' pivot='key' type='nominal' />
+            <column-instance column='[medicaid_qoq_value]' derivation='None' name='[none:medicaid_qoq_value:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_qoq_value:nk]' value='20' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_qoq_value:nk]' value='bold' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_qoq_value:nk]' value='#16877a' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_qoq_sub:nk]' value='9' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_qoq_sub:nk]' value='normal' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_qoq_sub:nk]' value='#8a99ad' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_qoq_value:nk]' />
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_qoq_sub:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#16877a' fontsize='20'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_qoq_value:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#8a99ad' fontsize='9'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_qoq_sub:nk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{CFDCE777-C276-5FD9-8FFE-3B7BEF392C3F}' />
+    </worksheet>
+    <worksheet name='KPI Medicaid prescriptions'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#8a99ad' fontsize='10'>Medicaid prescriptions</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cards' name='federated.e84e2cc41f502c29e180b759b87' />
+          </datasources>
+          <datasource-dependencies datasource='federated.e84e2cc41f502c29e180b759b87'>
+            <column caption='Medicaid Rx Sub' datatype='string' name='[medicaid_rx_sub]' role='dimension' type='nominal' />
+            <column caption='Medicaid Rx Value' datatype='string' name='[medicaid_rx_value]' role='dimension' type='nominal' />
+            <column-instance column='[medicaid_rx_sub]' derivation='None' name='[none:medicaid_rx_sub:nk]' pivot='key' type='nominal' />
+            <column-instance column='[medicaid_rx_value]' derivation='None' name='[none:medicaid_rx_value:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_rx_value:nk]' value='20' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_rx_value:nk]' value='bold' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_rx_value:nk]' value='#16877a' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_rx_sub:nk]' value='9' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_rx_sub:nk]' value='normal' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_rx_sub:nk]' value='#8a99ad' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_rx_value:nk]' />
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_rx_sub:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#16877a' fontsize='20'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_rx_value:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#8a99ad' fontsize='9'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:medicaid_rx_sub:nk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{DDF30CC6-3EB3-5551-B61C-BADC9B58B77C}' />
+    </worksheet>
+    <worksheet name='KPI Medicare beneficiaries'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#8a99ad' fontsize='10'>Medicare beneficiaries</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cards' name='federated.e84e2cc41f502c29e180b759b87' />
+          </datasources>
+          <datasource-dependencies datasource='federated.e84e2cc41f502c29e180b759b87'>
+            <column caption='Medicare Beneficiaries Sub' datatype='string' name='[medicare_beneficiaries_sub]' role='dimension' type='nominal' />
+            <column caption='Medicare Beneficiaries Value' datatype='string' name='[medicare_beneficiaries_value]' role='dimension' type='nominal' />
+            <column-instance column='[medicare_beneficiaries_sub]' derivation='None' name='[none:medicare_beneficiaries_sub:nk]' pivot='key' type='nominal' />
+            <column-instance column='[medicare_beneficiaries_value]' derivation='None' name='[none:medicare_beneficiaries_value:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_beneficiaries_value:nk]' value='20' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_beneficiaries_value:nk]' value='bold' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_beneficiaries_value:nk]' value='#1f5fa8' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_beneficiaries_sub:nk]' value='9' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_beneficiaries_sub:nk]' value='normal' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_beneficiaries_sub:nk]' value='#8a99ad' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_beneficiaries_value:nk]' />
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_beneficiaries_sub:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#1f5fa8' fontsize='20'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:medicare_beneficiaries_value:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#8a99ad' fontsize='9'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:medicare_beneficiaries_sub:nk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{9CFD2169-FAA3-577D-9877-5FB48ACCBF6C}' />
+    </worksheet>
+    <worksheet name='KPI Medicare prescribers'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#8a99ad' fontsize='10'>Medicare prescribers</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cards' name='federated.e84e2cc41f502c29e180b759b87' />
+          </datasources>
+          <datasource-dependencies datasource='federated.e84e2cc41f502c29e180b759b87'>
+            <column-instance column='[prescribers_sub]' derivation='None' name='[none:prescribers_sub:nk]' pivot='key' type='nominal' />
+            <column-instance column='[prescribers_value]' derivation='None' name='[none:prescribers_value:nk]' pivot='key' type='nominal' />
+            <column caption='Prescribers Sub' datatype='string' name='[prescribers_sub]' role='dimension' type='nominal' />
+            <column caption='Prescribers Value' datatype='string' name='[prescribers_value]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:prescribers_value:nk]' value='20' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:prescribers_value:nk]' value='bold' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:prescribers_value:nk]' value='#1f5fa8' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:prescribers_sub:nk]' value='9' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:prescribers_sub:nk]' value='normal' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:prescribers_sub:nk]' value='#8a99ad' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:prescribers_value:nk]' />
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:prescribers_sub:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#1f5fa8' fontsize='20'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:prescribers_value:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#8a99ad' fontsize='9'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:prescribers_sub:nk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{FA9C5F9C-25DB-57E5-8CA1-A372982E9EAD}' />
+    </worksheet>
+    <worksheet name='KPI Medicare spending'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#8a99ad' fontsize='10'>Medicare spending</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cards' name='federated.e84e2cc41f502c29e180b759b87' />
+          </datasources>
+          <datasource-dependencies datasource='federated.e84e2cc41f502c29e180b759b87'>
+            <column caption='Medicare Spending Sub' datatype='string' name='[medicare_spending_sub]' role='dimension' type='nominal' />
+            <column caption='Medicare Spending Value' datatype='string' name='[medicare_spending_value]' role='dimension' type='nominal' />
+            <column-instance column='[medicare_spending_sub]' derivation='None' name='[none:medicare_spending_sub:nk]' pivot='key' type='nominal' />
+            <column-instance column='[medicare_spending_value]' derivation='None' name='[none:medicare_spending_value:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_spending_value:nk]' value='20' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_spending_value:nk]' value='bold' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_spending_value:nk]' value='#1f5fa8' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_spending_sub:nk]' value='9' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_spending_sub:nk]' value='normal' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_spending_sub:nk]' value='#8a99ad' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_spending_value:nk]' />
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:medicare_spending_sub:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#1f5fa8' fontsize='20'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:medicare_spending_value:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#8a99ad' fontsize='9'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:medicare_spending_sub:nk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{1DEB5914-060C-5436-88E1-E8B6B906987A}' />
+    </worksheet>
+    <worksheet name='KPI Recruiting studies'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#8a99ad' fontsize='10'>Recruiting studies</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cards' name='federated.e84e2cc41f502c29e180b759b87' />
+          </datasources>
+          <datasource-dependencies datasource='federated.e84e2cc41f502c29e180b759b87'>
+            <column-instance column='[recruiting_sub]' derivation='None' name='[none:recruiting_sub:nk]' pivot='key' type='nominal' />
+            <column-instance column='[recruiting_value]' derivation='None' name='[none:recruiting_value:nk]' pivot='key' type='nominal' />
+            <column caption='Recruiting Sub' datatype='string' name='[recruiting_sub]' role='dimension' type='nominal' />
+            <column caption='Recruiting Value' datatype='string' name='[recruiting_value]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:recruiting_value:nk]' value='20' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:recruiting_value:nk]' value='bold' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:recruiting_value:nk]' value='#1f3a5f' />
+            <format attr='font-size' field='[federated.e84e2cc41f502c29e180b759b87].[none:recruiting_sub:nk]' value='9' />
+            <format attr='font-weight' field='[federated.e84e2cc41f502c29e180b759b87].[none:recruiting_sub:nk]' value='normal' />
+            <format attr='color' field='[federated.e84e2cc41f502c29e180b759b87].[none:recruiting_sub:nk]' value='#8a99ad' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:recruiting_value:nk]' />
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:recruiting_sub:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#1f3a5f' fontsize='20'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:recruiting_value:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#8a99ad' fontsize='9'><![CDATA[<[federated.e84e2cc41f502c29e180b759b87].[none:recruiting_sub:nk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{DC53A9E7-84C8-5B2A-A9F2-75BDAD9C38A6}' />
+    </worksheet>
+    <worksheet name='Last refresh'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f3a5f' fontsize='11'>Last refresh</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cards' name='federated.e84e2cc41f502c29e180b759b87' />
+          </datasources>
+          <datasource-dependencies datasource='federated.e84e2cc41f502c29e180b759b87'>
+            <column caption='Last Refresh' datatype='string' name='[last_refresh]' role='dimension' type='nominal' />
+            <column-instance column='[last_refresh]' derivation='None' name='[none:last_refresh:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.e84e2cc41f502c29e180b759b87].[none:last_refresh:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{9DC7E2A0-6192-571B-BCEB-B88A518DD310}' />
+    </worksheet>
+    <worksheet name='Medicaid by quarter'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f3a5f' fontsize='11'>Medicaid prescriptions by quarter (reimbursement in tooltip)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Medicaid by quarter' name='federated.74494493bb4169aed7227b31f92' />
+          </datasources>
+          <datasource-dependencies datasource='federated.74494493bb4169aed7227b31f92'>
+            <column-instance column='[period_label]' derivation='None' name='[none:period_label:nk]' pivot='key' type='nominal' />
+            <column caption='Period Label' datatype='string' name='[period_label]' role='dimension' type='nominal' />
+            <column caption='Prescriptions' datatype='integer' name='[prescriptions]' role='measure' type='quantitative' />
+            <column caption='Reimbursement' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[reimbursement]' role='measure' type='quantitative' />
+            <column caption='States Reporting' datatype='integer' name='[states_reporting]' role='measure' type='quantitative' />
+            <column-instance column='[prescriptions]' derivation='Sum' name='[sum:prescriptions:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[reimbursement]' derivation='Sum' name='[sum:reimbursement:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[states_reporting]' derivation='Sum' name='[sum:states_reporting:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.74494493bb4169aed7227b31f92].[sum:prescriptions:qk]' scope='rows' value='' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <tooltip column='[federated.74494493bb4169aed7227b31f92].[sum:reimbursement:qk]' />
+              <tooltip column='[federated.74494493bb4169aed7227b31f92].[sum:states_reporting:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#16877a' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.74494493bb4169aed7227b31f92].[sum:prescriptions:qk]</rows>
+        <cols>[federated.74494493bb4169aed7227b31f92].[none:period_label:nk]</cols>
+      </table>
+      <simple-id uuid='{BAD830B0-CA36-5FC9-B7A9-F3647C8A3FFA}' />
+    </worksheet>
+    <worksheet name='Medicare by period'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f3a5f' fontsize='11'>Medicare Part D by reporting period (periods are not comparable)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Medicare Part D periods' name='federated.15fedf90b61557a447d69cff58a' />
+          </datasources>
+          <datasource-dependencies datasource='federated.15fedf90b61557a447d69cff58a'>
+            <column caption='Measure' datatype='string' name='[measure]' role='dimension' type='nominal' />
+            <column caption='Measure Order' datatype='integer' name='[measure_order]' role='measure' type='quantitative' />
+            <column-instance column='[measure_order]' derivation='Min' name='[min:measure_order:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[period_order]' derivation='Min' name='[min:period_order:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[measure]' derivation='None' name='[none:measure:nk]' pivot='key' type='nominal' />
+            <column-instance column='[period]' derivation='None' name='[none:period:nk]' pivot='key' type='nominal' />
+            <column-instance column='[value]' derivation='None' name='[none:value:nk]' pivot='key' type='nominal' />
+            <column caption='Period' datatype='string' name='[period]' role='dimension' type='nominal' />
+            <column caption='Period Order' datatype='integer' name='[period_order]' role='measure' type='quantitative' />
+            <column caption='Value' datatype='string' name='[value]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.15fedf90b61557a447d69cff58a].[none:measure:nk]' direction='ASC' using='[federated.15fedf90b61557a447d69cff58a].[min:measure_order:qk]' />
+          <computed-sort column='[federated.15fedf90b61557a447d69cff58a].[none:period:nk]' direction='ASC' using='[federated.15fedf90b61557a447d69cff58a].[min:period_order:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.15fedf90b61557a447d69cff58a].[none:value:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.15fedf90b61557a447d69cff58a].[none:period:nk]</rows>
+        <cols>[federated.15fedf90b61557a447d69cff58a].[none:measure:nk]</cols>
+      </table>
+      <simple-id uuid='{3D0C58DF-FC7F-5F6A-9B5E-35DB2A47081A}' />
+    </worksheet>
+    <worksheet name='Medicare claims map'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f3a5f' fontsize='11'>Medicare Part D claims by state, 2024 (circle size = claims)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Medicare claims by state' name='federated.ee65b728cbfe8110ce83a04c065' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.ee65b728cbfe8110ce83a04c065'>
+            <column-instance column='[latitude]' derivation='Avg' name='[avg:latitude:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[longitude]' derivation='Avg' name='[avg:longitude:qk]' pivot='key' type='quantitative' />
+            <column caption='Beneficiaries' datatype='integer' name='[beneficiaries]' role='measure' type='quantitative' />
+            <column caption='Claims' datatype='integer' name='[claims]' role='measure' type='quantitative' />
+            <column caption='Latitude' datatype='real' name='[latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+            <column caption='Longitude' datatype='real' name='[longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+            <column-instance column='[state]' derivation='None' name='[none:state:nk]' pivot='key' type='nominal' />
+            <column caption='Prescribers' datatype='integer' name='[prescribers]' role='measure' type='quantitative' />
+            <column caption='Spending' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[spending]' role='measure' type='quantitative' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[beneficiaries]' derivation='Sum' name='[sum:beneficiaries:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[claims]' derivation='Sum' name='[sum:claims:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[prescribers]' derivation='Sum' name='[sum:prescribers:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[spending]' derivation='Sum' name='[sum:spending:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.ee65b728cbfe8110ce83a04c065].[avg:latitude:qk]' scope='rows' value='' />
+            <format attr='title' class='0' field='[federated.ee65b728cbfe8110ce83a04c065].[avg:longitude:qk]' scope='cols' value='' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <size column='[federated.ee65b728cbfe8110ce83a04c065].[sum:claims:qk]' />
+              <lod column='[federated.ee65b728cbfe8110ce83a04c065].[none:state:nk]' />
+              <tooltip column='[federated.ee65b728cbfe8110ce83a04c065].[sum:claims:qk]' />
+              <tooltip column='[federated.ee65b728cbfe8110ce83a04c065].[sum:prescribers:qk]' />
+              <tooltip column='[federated.ee65b728cbfe8110ce83a04c065].[sum:beneficiaries:qk]' />
+              <tooltip column='[federated.ee65b728cbfe8110ce83a04c065].[sum:spending:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#1f5fa8' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.ee65b728cbfe8110ce83a04c065].[avg:latitude:qk]</rows>
+        <cols>[federated.ee65b728cbfe8110ce83a04c065].[avg:longitude:qk]</cols>
+      </table>
+      <simple-id uuid='{6FDA9D5B-BF67-5DDA-B9B3-3A9528DD2506}' />
+    </worksheet>
+    <worksheet name='Regulatory timeline'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f3a5f' fontsize='11'>FDA approval and label events (newest first)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Regulatory events' name='federated.232f96af435799294f192c9eee1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.232f96af435799294f192c9eee1'>
+            <column caption='Date' datatype='string' name='[date]' role='dimension' type='nominal' />
+            <column caption='Event' datatype='string' name='[event]' role='dimension' type='nominal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:nk]' pivot='key' type='nominal' />
+            <column-instance column='[event]' derivation='None' name='[none:event:nk]' pivot='key' type='nominal' />
+            <column-instance column='[source]' derivation='None' name='[none:source:nk]' pivot='key' type='nominal' />
+            <column caption='Source' datatype='string' name='[source]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' value='9' />
+            <format attr='width' value='400' />
+            <format attr='text-align' value='left' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.232f96af435799294f192c9eee1].[none:date:nk]' value='95' />
+            <format attr='width' field='[federated.232f96af435799294f192c9eee1].[none:source:nk]' value='95' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.232f96af435799294f192c9eee1].[none:event:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.232f96af435799294f192c9eee1].[none:date:nk] / [federated.232f96af435799294f192c9eee1].[none:source:nk])</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{D955B1B3-506B-53AE-83F1-95567BB6E076}' />
+    </worksheet>
+    <worksheet name='Top FAERS terms'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f3a5f' fontsize='11'>Top 10 reported terms in suspect reports (not causal)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Top FAERS terms' name='federated.4b93d2cfa2582b04b8d7c8ab1d5' />
+          </datasources>
+          <datasource-dependencies datasource='federated.4b93d2cfa2582b04b8d7c8ab1d5'>
+            <column-instance column='[preferred_term]' derivation='None' name='[none:preferred_term:nk]' pivot='key' type='nominal' />
+            <column caption='Preferred Term' datatype='string' name='[preferred_term]' role='dimension' type='nominal' />
+            <column caption='Report Count' datatype='integer' name='[report_count]' role='measure' type='quantitative' />
+            <column-instance column='[report_count]' derivation='Sum' name='[sum:report_count:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.4b93d2cfa2582b04b8d7c8ab1d5].[none:preferred_term:nk]' direction='DESC' using='[federated.4b93d2cfa2582b04b8d7c8ab1d5].[sum:report_count:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.4b93d2cfa2582b04b8d7c8ab1d5].[sum:report_count:qk]' scope='cols' value='' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#a5543f' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.4b93d2cfa2582b04b8d7c8ab1d5].[none:preferred_term:nk]</rows>
+        <cols>[federated.4b93d2cfa2582b04b8d7c8ab1d5].[sum:report_count:qk]</cols>
+      </table>
+      <simple-id uuid='{D0139643-0D3A-55DC-A4FD-E010CCCAC1DD}' />
+    </worksheet>
+    <worksheet name='Top states'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f3a5f' fontsize='11'>Top 10 states by Medicare claims, 2024</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Top states' name='federated.5a87a2bd527aef127696149199d' />
+          </datasources>
+          <datasource-dependencies datasource='federated.5a87a2bd527aef127696149199d'>
+            <column caption='Claims' datatype='integer' name='[claims]' role='measure' type='quantitative' />
+            <column-instance column='[state]' derivation='None' name='[none:state:nk]' pivot='key' type='nominal' />
+            <column caption='Prescribers' datatype='integer' name='[prescribers]' role='measure' type='quantitative' />
+            <column caption='Spending' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[spending]' role='measure' type='quantitative' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[claims]' derivation='Sum' name='[sum:claims:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[prescribers]' derivation='Sum' name='[sum:prescribers:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[spending]' derivation='Sum' name='[sum:spending:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.5a87a2bd527aef127696149199d].[none:state:nk]' direction='DESC' using='[federated.5a87a2bd527aef127696149199d].[sum:claims:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.5a87a2bd527aef127696149199d].[sum:claims:qk]' scope='cols' value='' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <tooltip column='[federated.5a87a2bd527aef127696149199d].[sum:prescribers:qk]' />
+              <tooltip column='[federated.5a87a2bd527aef127696149199d].[sum:spending:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#1f5fa8' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.5a87a2bd527aef127696149199d].[none:state:nk]</rows>
+        <cols>[federated.5a87a2bd527aef127696149199d].[sum:claims:qk]</cols>
+      </table>
+      <simple-id uuid='{024B3193-B21A-505A-941A-4DFDD7169349}' />
+    </worksheet>
+    <worksheet name='Trials by status'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#1f3a5f' fontsize='11'>Registered resmetirom studies by status and phase</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Clinical trials' name='federated.973d26c7d763f7d496b4a5dc8fc' />
+          </datasources>
+          <datasource-dependencies datasource='federated.973d26c7d763f7d496b4a5dc8fc'>
+            <column-instance column='[overall_status]' derivation='None' name='[none:overall_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[phase]' derivation='None' name='[none:phase:nk]' pivot='key' type='nominal' />
+            <column caption='Overall Status' datatype='string' name='[overall_status]' role='dimension' type='nominal' />
+            <column caption='Phase' datatype='string' name='[phase]' role='dimension' type='nominal' />
+            <column caption='Studies' datatype='integer' name='[studies]' role='measure' type='quantitative' />
+            <column-instance column='[studies]' derivation='Sum' name='[sum:studies:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.973d26c7d763f7d496b4a5dc8fc].[none:overall_status:nk]' direction='DESC' using='[federated.973d26c7d763f7d496b4a5dc8fc].[sum:studies:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.973d26c7d763f7d496b4a5dc8fc].[sum:studies:qk]' scope='cols' value='' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.973d26c7d763f7d496b4a5dc8fc].[none:phase:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.973d26c7d763f7d496b4a5dc8fc].[none:overall_status:nk]</rows>
+        <cols>[federated.973d26c7d763f7d496b4a5dc8fc].[sum:studies:qk]</cols>
+      </table>
+      <simple-id uuid='{FD9ACE5F-F6C2-5ECD-B5C4-CF522B21338A}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='Overview'>
+      <style />
+      <size maxheight='2030' maxwidth='1400' minheight='2030' minwidth='1400' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='100000' id='27' param='vert' type-v2='layout-flow' w='100000' x='0' y='0'>
+            <zone fixed-size='80' h='3941' id='4' is-fixed='true' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+              <zone fixed-size='1175' forceUpdate='true' h='3941' id='2' is-fixed='true' type-v2='text' w='83929' x='0' y='0'>
+                <formatted-text>
+                  <run bold='true' fontalignment='1' fontcolor='#1f3a5f' fontsize='18'>Rezdiffra (resmetirom) Market Intelligence</run>
+                </formatted-text>
+              </zone>
+              <zone h='3941' id='3' name='Last refresh' show-title='false' w='16071' x='83929' y='0'>
+                <layout-cache cell-count-h='1' cell-count-w='1' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='130' h='6404' id='12' is-fixed='true' param='horz' type-v2='layout-flow' w='100000' x='0' y='3941'>
+              <zone h='6404' id='5' name='KPI Medicare beneficiaries' w='14285' x='0' y='3941'>
+                <layout-cache cell-count-h='1' cell-count-w='1' non-cell-size-h='33' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='6404' id='6' name='KPI Medicare spending' w='14285' x='14285' y='3941'>
+                <layout-cache cell-count-h='1' cell-count-w='1' non-cell-size-h='33' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='6404' id='7' name='KPI Medicare prescribers' w='14285' x='28570' y='3941'>
+                <layout-cache cell-count-h='1' cell-count-w='1' non-cell-size-h='33' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='6404' id='8' name='KPI Medicaid prescriptions' w='14285' x='42855' y='3941'>
+                <layout-cache cell-count-h='1' cell-count-w='1' non-cell-size-h='33' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='6404' id='9' name='KPI Medicaid Rx vs last year' w='14285' x='57140' y='3941'>
+                <layout-cache cell-count-h='1' cell-count-w='1' non-cell-size-h='33' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='6404' id='10' name='KPI Medicaid Rx vs prior quarter' w='14285' x='71425' y='3941'>
+                <layout-cache cell-count-h='1' cell-count-w='1' non-cell-size-h='33' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='6404' id='11' name='KPI Recruiting studies' w='14285' x='85710' y='3941'>
+                <layout-cache cell-count-h='1' cell-count-w='1' non-cell-size-h='33' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='3' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='340' h='16749' id='28' is-fixed='true' type-v2='layout-basic' w='100000' x='0' y='10345'>
+              <zone h='16749' id='15' param='horz' type-v2='layout-flow' w='57143' x='0' y='10345'>
+                <zone h='16749' id='13' name='Medicaid by quarter' w='57143' x='0' y='10345'>
+                  <layout-cache cell-count-w='9' minheight='157' non-cell-size-w='30' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#cfd6e0' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='5' />
+                    <format attr='padding' value='8' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='16749' id='29' param='horz' type-v2='layout-flow' w='42857' x='57143' y='10345'>
+                <zone h='16749' id='14' name='Medicare by period' w='42857' x='57143' y='10345'>
+                  <layout-cache cell-count-w='4' non-cell-size-w='161' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#cfd6e0' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='5' />
+                    <format attr='padding' value='8' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+            <zone fixed-size='420' h='20690' id='18' is-fixed='true' param='horz' type-v2='layout-flow' w='100000' x='0' y='27094'>
+              <zone h='20690' id='16' name='Medicare claims map' w='50071' x='0' y='27094'>
+                <layout-cache minheight='237' minwidth='202' type-h='scalable' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='8' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='20690' id='17' name='Top states' w='49928' x='50071' y='27094'>
+                <layout-cache cell-count-h='10' minwidth='200' non-cell-size-h='66' type-h='cell' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='8' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='360' h='17734' id='21' is-fixed='true' param='horz' type-v2='layout-flow' w='100000' x='0' y='47784'>
+              <zone h='17734' id='19' name='FAERS by month' w='45357' x='0' y='47784'>
+                <layout-cache minheight='166' minwidth='130' type-h='scalable' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='8' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='17734' id='20' name='Top FAERS terms' w='54642' x='45357' y='47784'>
+                <layout-cache cell-count-h='10' minwidth='260' non-cell-size-h='66' type-h='cell' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='8' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='340' h='16749' id='24' is-fixed='true' param='horz' type-v2='layout-flow' w='100000' x='0' y='65518'>
+              <zone fixed-size='889' h='16749' id='22' is-fixed='true' name='Trials by status' w='64214' x='0' y='65518'>
+                <layout-cache cell-count-h='4' minwidth='240' non-cell-size-h='66' type-h='cell' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='8' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='16749' id='23' name='Regulatory timeline' w='35786' x='64214' y='65518'>
+                <layout-cache cell-count-h='7' cell-count-w='1' non-cell-size-h='36' non-cell-size-w='191' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='8' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone h='17733' id='26' param='horz' type-v2='layout-flow' w='100000' x='0' y='82267'>
+              <zone h='17733' id='25' name='Data freshness' w='100000' x='0' y='82267'>
+                <layout-cache cell-count-h='10' cell-count-w='1' non-cell-size-h='36' non-cell-size-w='711' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#cfd6e0' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='5' />
+                  <format attr='padding' value='8' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='0' />
+            <format attr='padding' value='0' />
+            <format attr='background-color' value='#f2f4f7' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{FA4B91A7-226A-5679-B853-A408277CE850}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='dashboard' maximized='true' name='Overview'>
+      <viewpoints>
+        <viewpoint name='Data freshness'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='FAERS by month'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI Medicaid Rx vs last year'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI Medicaid Rx vs prior quarter'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI Medicaid prescriptions'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI Medicare beneficiaries'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI Medicare prescribers'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI Medicare spending'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI Recruiting studies'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Last refresh'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Medicaid by quarter'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Medicare by period'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Medicare claims map'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Regulatory timeline'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Top FAERS terms'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Top states'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Trials by status'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{67545675-3762-5D20-B474-3E84D46C04F9}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Data freshness'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F3CD7FD4-7577-521E-A2EA-E036EE868FF9}' />
+    </window>
+    <window class='worksheet' hidden='true' name='FAERS by month'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C494FC0F-B29F-5794-A689-E6372D53AD75}' />
+    </window>
+    <window class='worksheet' hidden='true' name='KPI Medicaid Rx vs last year'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AA113511-4034-5229-A141-D93B98686877}' />
+    </window>
+    <window class='worksheet' hidden='true' name='KPI Medicaid Rx vs prior quarter'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{73B74C88-5DF7-5E43-B0CD-3FAC6AEF3A94}' />
+    </window>
+    <window class='worksheet' hidden='true' name='KPI Medicaid prescriptions'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{44D93FE8-5DF5-5523-9BE1-6A1A0CA003F3}' />
+    </window>
+    <window class='worksheet' hidden='true' name='KPI Medicare beneficiaries'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BFFC9870-3B5C-5501-B640-7BC1661154F5}' />
+    </window>
+    <window class='worksheet' hidden='true' name='KPI Medicare prescribers'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{19490FE7-E2A6-5344-A126-4CC75FDEEE00}' />
+    </window>
+    <window class='worksheet' hidden='true' name='KPI Medicare spending'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A340AE9B-6A34-55E1-9D65-620056322870}' />
+    </window>
+    <window class='worksheet' hidden='true' name='KPI Recruiting studies'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E508293A-8250-541A-876F-C9A73C3A2E5C}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Last refresh'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5EFBF18F-9CBF-5E71-8A05-2EE218D790C3}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Medicaid by quarter'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C7BEA37B-1D51-5944-80A0-280A49F72D79}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Medicare by period'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{31DF5F5C-E2E8-59D0-9142-C4A70044B0EF}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Medicare claims map'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{FEB0AEEF-F51E-5174-9967-33A7648758BF}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Regulatory timeline'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C40B5B56-CA6F-51B8-98A6-6BC50F343EE0}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Top FAERS terms'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{12A50B4D-D92E-50CC-9BB8-49D81F658355}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Top states'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{0C84ABBE-B852-5489-A629-62001B4301CA}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Trials by status'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{D4E31F31-EF84-5D3B-B697-0FC5AA6BAABD}' />
+    </window>
+  </windows>
+  <explain-data enabled-for-viewer='false' extreme-values-enabled-for-all='false'>
+    <explanation-types>
+      <explanation-type enabled='true' type='extreme-values' />
+    </explanation-types>
+  </explain-data>
+</workbook>

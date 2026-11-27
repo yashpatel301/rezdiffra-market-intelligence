@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: rezdiffra
+      POSTGRES_PASSWORD: rezdiffra
+      POSTGRES_DB: rezdiffra
+    ports:
+      - "54329:5432"
+    volumes:
+      - rezdiffra_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rezdiffra -d rezdiffra"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  rezdiffra_pg:
